@@ -21,12 +21,6 @@
 /web/core/assets/generated/
 
 # =========================
-# Composer
-# =========================
-/vendor/
-/composer.lock
-
-# =========================
 # Node / Frontend
 # =========================
 /node_modules/

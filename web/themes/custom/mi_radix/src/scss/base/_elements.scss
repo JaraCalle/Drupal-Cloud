@@ -1,0 +1,48 @@
+// Botones
+.btn {
+  font-weight: 500;
+  border-radius: $border-radius;
+}
+
+.btn-primary {
+  background-color: $primary;
+  border-color: $primary;
+
+  &:hover {
+    background-color: lighten($primary, 8%);
+    border-color: lighten($primary, 8%);
+  }
+}
+
+// Cards
+.card {
+  background-color: #1e1e1e;
+  border: 1px solid $border-color;
+}
+
+// Formularios
+.form-control {
+  background-color: #1a1a1a;
+  border: 1px solid $border-color;
+  color: $body-color;
+
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 0.2rem rgba($primary, 0.25);
+  }
+}
+
+// Navbar links
+.nav-link {
+  color: $body-color;
+  &:hover {
+    color: $secondary;
+  }
+}
+
+// Navbar Brand
+.navbar-brand {
+  .navbar-brand__text span{  
+     color: $body-color;
+  }
+}

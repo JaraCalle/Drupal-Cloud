@@ -1,0 +1,26 @@
+// 🎨 Paleta oscura
+$body-bg: #121212; // Fondo general oscuro
+$body-color: #e0e0e0; // Texto claro
+$primary: #7f5af0; // Morado acento
+$secondary: #2cb67d; // Verde acento
+$success: #2cb67d;
+$danger: #ef4565;
+$warning: #ffb86b;
+$info: #3da9fc;
+
+// 🖋 Tipografía
+$font-family-sans-serif: 'JetBrains Mono', monospace;
+$font-family-monospace: 'JetBrains Mono', monospace;
+
+// Links
+$link-color: $primary;
+$link-hover-color: lighten($primary, 10%);
+
+// Bordes y sombras
+$border-color: #2a2a2a;
+$border-radius: 0.5rem;
+
+// Navbar
+$navbar-dark-color: #e0e0e0;
+$navbar-dark-bg: #1a1a1a;
+

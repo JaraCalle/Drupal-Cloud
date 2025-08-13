@@ -1,0 +1,70 @@
+# =========================
+# Drupal
+# =========================
+
+# Archivos privados de configuración
+/web/sites/*/settings*.php
+/web/sites/*/services*.yml
+/web/sites/*/files/php/*
+/web/sites/*/files/styles/*
+/web/sites/*/files/js/*
+/web/sites/*/files/css/*
+/web/sites/*/files/.htaccess
+/web/sites/*/files/imagecache/*
+/web/sites/*/files/pictures/*
+/web/sites/*/files/tmp/*
+
+# Archivos generados por Drupal
+/web/sites/default/files/
+/web/sites/default/private/
+/web/core/assets/vendor/
+/web/core/assets/generated/
+
+# =========================
+# Composer
+# =========================
+/vendor/
+/composer.lock
+
+# =========================
+# Node / Frontend
+# =========================
+/node_modules/
+/package-lock.json
+/yarn.lock
+.pnp.*
+.pnp.js
+
+# Archivos de build frontend
+/dist/
+/build/
+/.cache/
+.tmp/
+
+# =========================
+# Sistemas y OS
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.log
+*.tmp
+*.swp
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# Backups
+# =========================
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.zip
+*.rar

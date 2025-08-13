@@ -1,0 +1,5 @@
+# Schema for the configuration files of the mi_radix theme.
+
+mi_radix.settings:
+  type: theme_settings
+  label: 'mi_radix settings'

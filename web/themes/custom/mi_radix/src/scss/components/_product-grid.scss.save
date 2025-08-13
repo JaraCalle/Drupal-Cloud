@@ -1,0 +1,50 @@
+.view-product-catalog {
+  // Ajustes generales de la vista
+  padding: 2rem 0;
+
+  .views-row {
+    background-color: #1b1b1b;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    padding: 1rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    // Imagen del producto
+    .field-content {
+      margin-bottom: 1rem;
+
+      img {
+        max-width: 100%;
+        border-radius: $border-radius;
+      }
+    }
+
+    // Título del producto
+    .views-field-title .field-content {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: $body-color;    
+      max-width: 100%;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    // Enlace al producto como botón
+    span a {
+      @extend .btn;
+      @extend .btn-primary;
+      text-decoration: none;
+      margin-top: auto; // Se mantiene abajo si hay más contenido
+    }
+  }
+}
